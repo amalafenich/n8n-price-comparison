@@ -50,7 +50,3 @@ Modifier la recherche dans les URL des nœuds `HTTP Request`, `HTTP Request1`, `
 
 - Les sélecteurs CSS dépendent de la structure des sites : ils peuvent devoir être mis à jour si un site change son HTML.
 - Respecter les conditions d'utilisation de chaque site et les limites de votre offre ScraperAPI.
-
-## Sécurité
-
-Ne publiez jamais votre clé API ni vos identifiants. Ce dépôt contient uniquement des placeholders.
